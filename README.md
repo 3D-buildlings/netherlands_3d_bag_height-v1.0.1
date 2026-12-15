@@ -36,7 +36,7 @@ The pipeline consists of the following main stages:
 
 The model predicts a height value for each relevant building pixel rather than producing a single height value for an entire image.
 
-![Uploading image.png…]()
+<img width="1100" height="733" alt="image" src="https://github.com/user-attachments/assets/d1de7825-0243-493b-a179-e043c86ce0fc" />
 
 
 ## Data Sources
