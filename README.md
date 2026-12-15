@@ -11,6 +11,7 @@ Building height information is essential for 3D city modeling, urban analysis, a
 This project investigates an approach to estimating relative building heights directly from RGB satellite imagery. The 3D BAG database is used to extract reference building geometries and height measurements during training.
 
 After training, the model can generate building height predictions from new RGB imagery without requiring direct access to 3D BAG during inference.
+<img width="1100" height="619" alt="image" src="https://github.com/user-attachments/assets/000d7ad2-8f52-4e73-bfbe-ebf1984e31b0" />
 
 ## Methodology
 
