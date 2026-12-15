@@ -1,9 +1,10 @@
-<img width="1100" height="733" alt="image" src="https://github.com/user-attachments/assets/3428bfbf-6182-4247-b0d1-d74c0494cca6" /># Building Height Estimation from Satellite Imagery Using Deep Learning
+# Building Height Estimation from Satellite Imagery Using Deep Learning
 
 A supervised deep learning pipeline for estimating building heights from RGB satellite imagery, using 3D BAG as the reference source for training labels.
 
 The project explores pixel-wise building height regression using a U-Net architecture with a ResNet-18 encoder, combining geospatial data processing, computer vision, and model optimization.
-
+<img width="1100" height="733" alt="image" src="https://github.com/user-attachments/assets/3428bfbf-6182-4247-b0d1-d74c0494cca6" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/3428bfbf-6182-4247-b0d1-d74c0494cca6" />
 ## Overview
 
 Building height information is essential for 3D city modeling, urban analysis, and geospatial applications. However, detailed building height data is not always available for every geographic area.
