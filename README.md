@@ -1,4 +1,4 @@
-# Building Height Estimation from Satellite Imagery Using Deep Learning
+<img width="1100" height="733" alt="image" src="https://github.com/user-attachments/assets/3428bfbf-6182-4247-b0d1-d74c0494cca6" /># Building Height Estimation from Satellite Imagery Using Deep Learning
 
 A supervised deep learning pipeline for estimating building heights from RGB satellite imagery, using 3D BAG as the reference source for training labels.
 
@@ -57,6 +57,11 @@ The reported experiment used 864 image patches:
 | Validation | 75 |
 | Testing | 71 |
 | **Total** | **864** |
+
+<img width="1565" height="514" alt="image" src="https://github.com/user-attachments/assets/6999affd-2e25-47b1-89c7-1281612c151a" />
+<img width="1565" height="514" alt="image" src="https://github.com/user-attachments/assets/55b691a0-5362-4e67-9066-8e3ced911c50" />
+<img width="1100" height="361" alt="image" src="https://github.com/user-attachments/assets/549d1e1e-53d4-47e5-8314-2397df84d8ef" />
+
 
 ### Test Set Performance
 
